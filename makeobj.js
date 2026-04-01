@@ -1,5 +1,7 @@
 import * as THREE from "three";
 
+
+
 export default class PickObject {
   constructor(material, geometry) {
     this.material = material;
